@@ -20,8 +20,7 @@ First release.
   upgrades; portable mode with separate settings.
 - HTREASURE branding (template kit), splash screen, standard About box, light and dark themes, fixed-size window with an
   in-window Close button.
-- HTREASURE Security Advisory History (Help > About > Security Advisory History, Help > Security Advisories), working
-  offline from a bundled snapshot.
+- Signed HTREASURE security advisory data bundled with each release.
 - Windows 7 SP1 / 8.1 / 10 / 11 build (.NET Framework 4.8) and Windows 8.0 build (.NET Framework 4.6.1).
 - Inno Setup installer with prerequisite detection and consent-based .NET download from Microsoft; portable ZIP;
   self-signed code signing; release packaging with SHA-256 checksums.

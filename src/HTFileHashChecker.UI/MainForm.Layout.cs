@@ -431,8 +431,6 @@ namespace HTFileHashChecker.UI
                 Item("&Options...", Keys.Control | Keys.Oemcomma, (s, e) => ShowOptions()),
             });
 
-            // Help menu as defined by the HTREASURE standards:
-            //   Help > About > About this application | Security Advisory History, and Help > Security Advisories.
             var help = new ToolStripMenuItem("&Help");
             help.DropDownItems.AddRange(new ToolStripItem[]
             {
@@ -440,10 +438,9 @@ namespace HTFileHashChecker.UI
                 Item("About &Hash Algorithms", Keys.None, (s, e) => ShowHelp(HelpForm.Topic.Algorithms)),
                 Item("Checksum &Manifest Formats", Keys.None, (s, e) => ShowHelp(HelpForm.Topic.Manifests)),
                 new ToolStripSeparator(),
-                SecurityAdvisoryUi.CreateAdvisoriesMenuItem(this, () => app.Standards, Theme.LoadAppIcon()),
                 Item("Open &Log Folder", Keys.None, (s, e) => OpenLogFolder()),
                 new ToolStripSeparator(),
-                SecurityAdvisoryUi.CreateAboutMenu(this, ShowAbout, () => app.Standards, Theme.LoadAppIcon()),
+                Item("&About", Keys.None, (s, e) => ShowAbout()),
             });
 
             m.Items.AddRange(new ToolStripItem[] { file, tools, settings, help });

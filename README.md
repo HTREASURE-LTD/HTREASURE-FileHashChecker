@@ -25,7 +25,7 @@ completely offline: no account, no subscription, no telemetry.
   absolute paths and ambiguous entries.
 - **Reports** in TXT, CSV and HTML (safely escaped).
 - **Optional Explorer menu**: "Calculate Hash with HT File Hash Checker" for files and folders (off by default).
-- **HTREASURE standards**: corporate branding, Security Advisory History (Help > About), signed release manifest.
+- **HTREASURE standards**: corporate branding, signed security advisory data and release manifest.
 - Light and dark themes, keyboard shortcuts, accessible names, high-DPI layout.
 
 ## Downloads

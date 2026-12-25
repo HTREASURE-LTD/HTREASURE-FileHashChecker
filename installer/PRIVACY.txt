@@ -12,8 +12,8 @@ HT File Hash Checker does not collect, transmit or share personal data.
   after the retention period you choose:
     %LOCALAPPDATA%\HTREASURE LTD\HT File Hash Checker\Logs
 - Reports and checksum manifests are saved only where you choose.
-- The Security Advisory History reads advisory data bundled with this release. No advisory service is configured
-  for this version, so it makes no network connection.
+- Security advisory data is bundled with this release. No advisory service is configured for this version, so the
+  program makes no network connection for it.
 
 Setup connects to the internet only if this computer is missing the Microsoft .NET Framework, and only after you
 agree. It then downloads Microsoft's official installer from download.microsoft.com over HTTPS, checks its SHA-256
