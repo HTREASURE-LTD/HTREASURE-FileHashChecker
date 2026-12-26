@@ -17,7 +17,6 @@
 | Setup: ".NET Framework ... is required ... needs administrator rights" | Run Setup again and choose *Install for all users*, or install .NET Framework 4.8 from Microsoft first. |
 | Setup: "could not download ... securely" | Older Windows versions may lack modern TLS support. Install .NET Framework 4.8 from Microsoft's offline installer, then run Setup again. Setup never weakens security to work around this. |
 | Setup: "A newer version ... is already installed" | Setup does not downgrade. Uninstall the newer version first if you really need this one. |
-| Security Advisory History: "Development build: ... not signed" | You are running an internal build. Release builds carry a signed advisory snapshot. |
 | Settings reset to defaults | The settings file could not be read; it was renamed to `settings.xml.corrupt` next to the original. |
 | Text too small or blurred on high-DPI screens | Use the .NET Framework 4.8 build (Windows 10 1703+ for per-monitor scaling). |
 

@@ -75,12 +75,6 @@ account (no administrator rights needed). Selecting several files opens one wind
 time (1 for hard disks; 2-4 can help on SSDs), log retention, include subfolders, skip online-only cloud files,
 complete folder comparison by default, open reports after saving, confirm before clearing the list.
 
-## Security Advisory History
-
-**Help > About > Security Advisory History** or **Help > Security Advisories** shows HTREASURE security advisories for
-this version, from data bundled with the release (it works offline). An empty list is not proof that the software is
-free from vulnerabilities. **Export Security Report** saves the assessment as Markdown or JSON.
-
 ## Keyboard shortcuts
 
 | Keys | Action |

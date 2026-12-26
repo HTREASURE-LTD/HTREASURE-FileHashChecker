@@ -7,8 +7,7 @@ through GitHub's private vulnerability reporting for this repository if it is en
 About), Windows version, steps to reproduce and the impact you expect. Please do not open a public issue.
 
 HTREASURE LTD will acknowledge reports, assess them, and publish confirmed issues as HTREASURE security advisories
-(`HTSA-YYYY-NNNN`) through the central advisory registry, so they appear in **Help > Security Advisories** of every
-affected version.
+(`HTSA-YYYY-NNNN`) through the central advisory registry, together with the version that fixes them.
 
 ## Supported versions
 
@@ -47,7 +46,7 @@ types only, never file contents, hashes or full paths.
 (no shell extension DLL, no service). Arguments from other instances arrive over a named pipe that only the same user
 account can open, with size limits.
 
-**Security Advisory History.** Advisory data is accepted only with a valid ECDSA P-256 signature from a key embedded in
+**Security advisory data.** Advisory data is accepted only with a valid ECDSA P-256 signature from a key embedded in
 the program, strict schema validation (unknown fields rejected), and rollback protection.
 
 **Distribution.** Release files are signed with HTREASURE LTD's self-signed certificate (see

@@ -28,7 +28,7 @@ namespace HTFileHashChecker.UI
         public HashWorkspace Workspace;
         public ExplorerIntegration Explorer;
 
-        /// <summary>HTREASURE standards runtime (Security Advisory History), created on first use.</summary>
+        /// <summary>HTREASURE standards runtime (signed advisory data bundled with the release), created on first use.</summary>
         private Lazy<HTStandardsRuntime> standards;
 
         public HTStandardsRuntime Standards { get { return standards.Value; } }

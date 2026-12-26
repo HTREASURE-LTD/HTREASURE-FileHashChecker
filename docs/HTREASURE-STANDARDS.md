@@ -40,10 +40,10 @@ it is merged, this product will reference the central projects and the local cop
 
 ## Where the standards appear in the application
 
-- **Help > About > About this application**: standard HTREASURE About box (product, version, copyright, publisher,
+- **Help > About**: standard HTREASURE About box (product, version, copyright, publisher,
   company number, registered address, logo).
-- **Help > About > Security Advisory History** and **Help > Security Advisories**: Security Advisory History screen,
-  working offline from the bundled snapshot.
+- The signed advisory snapshot is bundled with each release. The program has no Security Advisory History screen
+  (HTREASURE decision, December 2026).
 - Splash screen at start-up; Deep Navy product header; footer with `© <year> HTREASURE LTD · An HTREASURE LTD product`.
 
 ## Release signing
